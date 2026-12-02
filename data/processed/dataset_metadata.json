@@ -1,0 +1,57 @@
+{
+  "volatility_method": "window-local centered math.fsum sample std, ddof=1",
+  "sources": [
+    {
+      "path": "data/raw/hourly_stablecoin.parquet",
+      "sha256": "e8b151a360e386443389d9abe45a6b2c1467c3c9a3c6da449fe495fba09a95bf"
+    },
+    {
+      "path": "data/interim/hourly_stablecoin_onchain_features.parquet",
+      "sha256": "adb8c4f06abd3d6bd0697345463d341c86fc18e4f6a4edbe634af8264db58942"
+    },
+    {
+      "path": "data/interim/hourly_stablecoin_market_features.parquet",
+      "sha256": "20d63178d4691805bed28dab74726f969681d615ac385606034f04863f06b4e1"
+    }
+  ],
+  "pipeline": "configured raw root (hourly_stablecoin.parquet) + interim root (hourly_stablecoin_market_features.parquet + hourly_stablecoin_onchain_features.parquet) -> merge on coin/hour -> compute calendar-based market features, merged-onset labels and causal prediction eligibility -> shift timestamps to completed-bar close -> master.parquet + depeg_episodes.parquet in the output directory",
+  "master": "data/processed/master.parquet",
+  "master_sha256": "1486801a1bb5897be4ecc440e2a86b0d29a6a04e760d0ec36b076a3edc19cf38",
+  "episodes": "data/processed/depeg_episodes.parquet",
+  "episodes_sha256": "d7047ce6633500aab03abcc1d6f07663d0fe87d2ad50a40573c6edb6e3a154d9",
+  "preparation_source": "data_processing/dataset_transformation.py",
+  "preparation_sha256": "fd28480cb26993500141b9604a102a96af5f28d42ba07df5fbfb543074cd32ac",
+  "market_features_source": "data_processing/build_market_features.py",
+  "market_features_sha256": "f2a1e475fd06aa80f111e168778a181e5e515b72e76e3a74f455e35007cc2b76",
+  "rows": 345361,
+  "episodes_defined": 79,
+  "counts": {
+    "tier1_h1": {
+      "eligible_rows": 291141,
+      "positive_hours": 52
+    },
+    "tier1_h6": {
+      "eligible_rows": 290659,
+      "positive_hours": 310
+    },
+    "tier1_h24": {
+      "eligible_rows": 289039,
+      "positive_hours": 1249
+    },
+    "tier2_h1": {
+      "eligible_rows": 267919,
+      "positive_hours": 51
+    },
+    "tier2_h6": {
+      "eligible_rows": 267486,
+      "positive_hours": 299
+    },
+    "tier2_h24": {
+      "eligible_rows": 266037,
+      "positive_hours": 1196
+    }
+  },
+  "clock": "bar close = source bar start + 1 hour",
+  "target": "new merged episode starts in (origin, origin+h]",
+  "recovery": "exclude through 24 hours after recovery anchor of confirmed two-hour dip"
+}

@@ -1,0 +1,2 @@
+# Full frozen modelling/reporting environment; acquisition is optional.
+-r requirements.lock

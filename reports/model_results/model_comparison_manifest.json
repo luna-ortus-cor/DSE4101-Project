@@ -1,0 +1,28 @@
+{
+  "sources": [
+    {
+      "path": "artifacts/final_run",
+      "run_id": "a4b62db2-1fc8-42ec-9a5f-3a94999860f5",
+      "sha256": {
+        "run.json": "9661514af8ee9deb580eabb4f2d24a7805b31d79e50c8e00d6da8b8241e99997",
+        "summary.csv": "43f9f56b8d43eb227e222a36ec5e6c3919997e3c93329f01e302a1b55d6def88",
+        "by_year.csv": "38568d2dbeda68dbe31e2aaaa04af473471769a601a3df8731a740e5e759e5da"
+      }
+    }
+  ],
+  "headline_metrics": [
+    "median_lead_hours",
+    "episode_recall",
+    "false_alarms",
+    "false_alarms_per_coin_month",
+    "average_precision"
+  ],
+  "primary_horizons": [
+    6,
+    24
+  ],
+  "supplementary_horizons": [
+    1
+  ],
+  "note": "Saved results combined without retraining or changing metrics."
+}

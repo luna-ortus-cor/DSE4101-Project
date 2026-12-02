@@ -1,0 +1,89 @@
+{
+  "sources": [
+    {
+      "path": "artifacts/final_run",
+      "run_id": "a4b62db2-1fc8-42ec-9a5f-3a94999860f5",
+      "manifest_sha256": "9661514af8ee9deb580eabb4f2d24a7805b31d79e50c8e00d6da8b8241e99997"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h1_2021/test.parquet",
+      "sha256": "89eba69f0f3a4a9161db8f1b6bb29bbd3dea0710dd4e0c5832cbea4f86c4098f",
+      "pipeline_sha256": "eeead8f36a3067f02a9cdb0112405b4c5723de7109aea5dadc92b9b0bfb6bbd2"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h1_2022/test.parquet",
+      "sha256": "6ff60e2bae374e2160ac8afab13cbbd5f39fd4f604f866ae8dfa4cb91b4a1f61",
+      "pipeline_sha256": "c451d6d60fbfb3a4463b389f9363149ba0938bbc12f233b86bcbc3e5590ce211"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h1_2023/test.parquet",
+      "sha256": "6d741d3b22760ff5f04f9709a929533cc4b7192fdbee1886b29ef91915eaa0c5",
+      "pipeline_sha256": "1ace27b2a3a9858368631a769610a430bc7e064858348886144b33f7a9723086"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h1_2024/test.parquet",
+      "sha256": "2f7aa1d6e2297c30d34875649dc12376912b7dbc72860ccbed8769d3618c687d",
+      "pipeline_sha256": "b52daa3e9030770e8a69122aac77ef64bdf49f3d224239c6a90cf558abb7044d"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h1_2025/test.parquet",
+      "sha256": "035ee32eab2003606eeaa340a6d5e300c34f789969642eed0c8d304eeef27719",
+      "pipeline_sha256": "0f3f4bba27ce9b1b4842a144584c47ab9a3b5eba5f1df5995bc866efe86f922d"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h6_2021/test.parquet",
+      "sha256": "3002298ca6db21981f2f1c3446066c4edd561a71f1224d0449fcb0b5b58fdf00",
+      "pipeline_sha256": "3976d316286deb5a15e352b9c11fa10f95921e55e10ebca5cfe244fd4f5e6921"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h6_2022/test.parquet",
+      "sha256": "2ecdefef217b21dec7a77de2d30e013d629fc04fbdb38207a87c2b906bf36d9e",
+      "pipeline_sha256": "4b2225478eb36cc5638283c89be7318ae0ba649c721f0d9c6dbe1d20455a79f1"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h6_2023/test.parquet",
+      "sha256": "3326cccb882e34bb12ee7a51d450186448ec98ab493e351e37d30bcda78e6f56",
+      "pipeline_sha256": "75381e5595dc19b03ed6973777d120d25d6fa91589f5813c7625cb9550409d69"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h6_2024/test.parquet",
+      "sha256": "433da428a0768b74dd909d8da7b496310196296cd0bf4d42d7e6aaa946d8dc5d",
+      "pipeline_sha256": "3ce6ae4765565c6ecf16c23ee06d7d5b8f119ad901ca5a8f0d2702044722b4df"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h6_2025/test.parquet",
+      "sha256": "9acee8e13d3b8acd1d5ea42184a3910798bef9f1d785cd6a19d689d84566ea86",
+      "pipeline_sha256": "c571b6439bc956f8d39db46438193ade4bc5008c7b1acf07b0fa1fcee282251f"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h24_2021/test.parquet",
+      "sha256": "4073c6fab2b24d53874d4046496e8c98d70a05709e3fd2f677a236c84ae33f43",
+      "pipeline_sha256": "76541b99468f90c860ac4e80a23d7ffb8447f37d7ec26c443c6585173e22f30c"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h24_2022/test.parquet",
+      "sha256": "f10ad1deb1b76de81f5c3c8548106b760ac1130a05b334096bf03e9e951475fe",
+      "pipeline_sha256": "35f7b71d8d747f4df883a70b5771a850995fcf635f4ed8ac00f411030f8a05b7"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h24_2023/test.parquet",
+      "sha256": "23ad7209b9f8708b7a3a12c1b947a19856b7e5760cdb548549e0cae8487e09dd",
+      "pipeline_sha256": "ad38c466ae9584a9512e016cfcec4f17057c68408ab8d7ea3b988b8a50cd7a9f"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h24_2024/test.parquet",
+      "sha256": "fa31629e50fd99a108ffd5f1f7bbfe72611108f3923c866b6c8e104161067f13",
+      "pipeline_sha256": "4ccab8694ef976474081fa30d0a9c02719af60e19709d44e60cb2112915c5c72"
+    },
+    {
+      "path": "artifacts/final_run/fits/xgboost_market_onchain_h24_2025/test.parquet",
+      "sha256": "30f0742f2bf1e4df5f8ad73a8b1722b2f33c02cdde45613c359dfbadaca61175",
+      "pipeline_sha256": "23bb639458fc6a2f795ba43cf973c55bcbf12663100843dd6b79180e67ddf32c"
+    }
+  ],
+  "notes": [
+    "LR coefficients follow training winsorisation and standardisation, with derived features.",
+    "RF impurity importance and SHAP are descriptive, not causal.",
+    "XGB SHAP recalculated from selected test partitions."
+  ]
+}
